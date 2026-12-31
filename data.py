@@ -11,3 +11,8 @@ ORDER_DATA = {
     "comment": "Привезите быстрее"
 }
 
+
+ERROR_DUPLICATE_LOGIN = "Этот логин уже используется. Попробуйте другой."
+ERROR_NOT_ENOUGH_DATA_CREATE = "Недостаточно данных для создания учетной записи"
+ERROR_NOT_ENOUGH_DATA_LOGIN = "Недостаточно данных для входа"
+ERROR_ACCOUNT_NOT_FOUND = "Учетная запись не найдена"
